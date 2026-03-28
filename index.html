@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STEP RAILWAY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <header class="site-header home-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">STEP RAILWAY</a>
+      <a class="header-action" href="./ticket.html?mode=check">ბილეთის შემოწმება/დაბრუნება</a>
+    </div>
+
+    <div class="container hero-content">
+      <div class="hero-copy">
+        <h1>შეიძინეთ მატარებლის ბილეთები ონლაინ</h1>
+        <p>გისურვებთ ბედნიერ მგზავრობას</p>
+      </div>
+
+      <div class="search-panel card-shell">
+        <h2>დაჯავშნეთ მატარებლის ბილეთი</h2>
+        <form id="search-form" class="search-grid">
+          <label class="field">
+            <select id="from-station" required>
+              <option value="">საიდან</option>
+            </select>
+          </label>
+
+          <label class="field">
+            <select id="to-station" required>
+              <option value="">სად</option>
+            </select>
+          </label>
+
+          <label class="field input-with-icon">
+            <input id="travel-date" type="date" required />
+            <i class="bi bi-calendar3"></i>
+          </label>
+
+          <label class="field">
+            <input id="passenger-count" type="number" min="1" max="6" placeholder="მგზავრების რაოდენობა" required />
+          </label>
+
+          <button type="submit" class="primary-btn search-btn">მატარებლების მოძებნა</button>
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="feature-section">
+      <div class="container feature-grid">
+        <div class="feature-image-wrap">
+          <img src="./assets/rail-illustration.png" alt="მოგზაურობის ილუსტრაცია" class="feature-image" />
+        </div>
+
+        <div class="feature-copy">
+          <h2>მატარებლის ბილეთები</h2>
+          <p>
+            რკინიგზის ბილეთების შესაძენად თქვენ დაგჭირდებათ თითოეული მგზავრის პირადი ნომერი.
+            გთხოვთ მოამზადოთ ეს ინფორმაცია წინასწარ.
+          </p>
+
+          <div class="perk-grid">
+            <div class="perk-item">
+              <span class="perk-icon"><i class="bi bi-bar-chart-line"></i></span>
+              <span>შეუზღუდავი შეთავაზებები</span>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon"><i class="bi bi-ticket-perforated"></i></span>
+              <span>24X7 მხარდაჭერა</span>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon"><i class="bi bi-shield-check"></i></span>
+              <span>100% უსაფრთხო</span>
+            </div>
+            <div class="perk-item">
+              <span class="perk-icon"><i class="bi bi-credit-card"></i></span>
+              <span>100% უსაფრთხო გადახდა</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>©2023 <a href="./index.html">Step Railway</a>. ყველა უფლება დაცულია.</p>
+    </div>
+  </footer>
+
+  <script src="./shared.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>

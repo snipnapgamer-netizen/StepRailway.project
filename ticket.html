@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STEP RAILWAY</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body class="plain-page">
+  <header class="site-header compact-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html">STEP RAILWAY</a>
+      <a class="header-action" href="./ticket.html?mode=check">ბილეთის შემოწმება/დაბრუნება</a>
+    </div>
+  </header>
+
+  <main class="ticket-main container">
+    <section id="booking-view" class="ticket-layout hidden">
+      <div class="booking-left">
+        <div class="card-shell booking-summary">
+          <h2>მგზავრების მონაცემები</h2>
+          <p class="muted">შეიყვანეთ თქვენი მონაცემები</p>
+          <div id="chosen-train-box"></div>
+        </div>
+
+        <form id="booking-form" class="card-shell booking-form">
+          <div class="form-title-row">
+            <div>
+              <h3>საკონტაქტო ინფორმაცია</h3>
+            </div>
+          </div>
+
+          <div class="form-grid two-col">
+            <label class="field text-field">
+              <span>იმეილი*</span>
+              <input name="email" type="email" required />
+            </label>
+            <label class="field text-field">
+              <span>ტელეფონის ნომერი*</span>
+              <input name="phone" type="tel" required />
+            </label>
+          </div>
+
+          <div class="passenger-section">
+            <h3>მგზავრის ინფორმაცია</h3>
+            <div id="passengers-container"></div>
+          </div>
+
+          <div class="payment-box">
+            <h3>გადახდის გვერდი</h3>
+            <p class="muted">ყველა ველი აუცილებლად უნდა შეივსოს</p>
+            <div class="form-grid two-col">
+              <label class="field text-field">
+                <span>ბარათის ნომერი*</span>
+                <input name="cardNumber" type="text" maxlength="19" placeholder="0000 0000 0000 0000" required />
+              </label>
+              <label class="field text-field">
+                <span>მოქმედების ვადა*</span>
+                <input name="exp" type="text" maxlength="5" placeholder="MM/YY" required />
+              </label>
+              <label class="field text-field">
+                <span>CVC / CVV</span>
+                <input name="cvv" type="text" maxlength="4" required />
+              </label>
+              <label class="field text-field">
+                <span>ბარათის მფლობელი</span>
+                <input name="cardName" type="text" required />
+              </label>
+            </div>
+          </div>
+
+          <label class="terms-check">
+            <input type="checkbox" id="terms-check" required />
+            <span>წავიკითხე და ვეთანხმები წესებს</span>
+          </label>
+
+          <div class="booking-actions">
+            <button type="submit" class="primary-btn">ბილეთის რეგისტრაცია</button>
+          </div>
+        </form>
+      </div>
+
+      <aside class="invoice-box card-shell">
+        <h3>ინვოისი</h3>
+        <div id="invoice-seats"></div>
+        <div class="invoice-total">
+          <span>სულ:</span>
+          <strong id="invoice-total"></strong>
+        </div>
+      </aside>
+    </section>
+
+    <section id="check-view" class="check-view hidden">
+      <div class="card-shell check-shell">
+        <h1>ბილეთის ნომერი</h1>
+        <form id="check-form" class="check-form">
+          <label class="field text-field">
+            <span>შეიყვანეთ ბილეთის ნომერი</span>
+            <input id="ticket-id-input" type="text" placeholder="TKT-123456" required />
+          </label>
+          <div class="check-actions">
+            <button type="submit" class="primary-btn">შემოწმება</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="confirmation-view" class="confirmation-view hidden"></section>
+  </main>
+
+  <footer class="site-footer alt-footer">
+    <div class="container footer-inner">
+      <p>©2023 <a href="./index.html">Step Railway</a>. ყველა უფლება დაცულია.</p>
+    </div>
+  </footer>
+
+  <script src="./shared.js"></script>
+  <script src="./ticket.js"></script>
+</body>
+</html>
